@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252429258267",
+    "project_id": "real-time-tracking-platform",
+    "storage_bucket": "real-time-tracking-platform.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252429258267:android:628c44adb610782e1cb2be",
+        "android_client_info": {
+          "package_name": "com.example.fieldpulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv7t5XvCpJuN9HK-d_UoW8i1WAi6BgeQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
